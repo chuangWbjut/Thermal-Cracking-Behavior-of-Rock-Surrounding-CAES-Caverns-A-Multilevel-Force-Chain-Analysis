@@ -1,4 +1,4 @@
-# Thermal Cracking
+# Thermally Induced Microcracks in Granite
 
 [Microcrack counts by treatment temperature (CSV)](Thermal_microcrack_counts.csv)
 
