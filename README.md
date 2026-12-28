@@ -1,6 +1,6 @@
 # Thermal Cracking Behavior of Rock Surrounding Compressed Air Energy Storage Caverns: A Multilevel Force Chain Analysis
 
-This repository contains model parameters and selected datasets for the study. We are preparing the accompanying code for release after acceptance of the manuscript.
+This repository provides the numerical model parameters and selected processed datasets supporting the investigation of thermal cracking and multilevel force transmission in granite. The accompanying numerical codes are currently being organized and documented and will be made publicly available upon acceptance of the manuscript.
 
 | Folder | Contents |
 |---|---|
