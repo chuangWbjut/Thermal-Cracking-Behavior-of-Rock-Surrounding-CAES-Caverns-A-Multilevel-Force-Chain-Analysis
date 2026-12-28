@@ -1,4 +1,4 @@
-threshold_N,treatment_temperature_C,intragranular_count,intergranular_count,total_count
+threshold_N,treatment_temperature_C,intragranular_count,intergranular_count,total_high_force_contact_count
 85.472,200,13592,10619,24211
 85.472,300,13682,10557,24239
 85.472,400,13126,10106,23232
