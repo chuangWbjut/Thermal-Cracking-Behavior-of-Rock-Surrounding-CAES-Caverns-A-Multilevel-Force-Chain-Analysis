@@ -1,3 +1,3 @@
 # Companion Code
 
-We are organizing and documenting the model-generation scripts and FISH routines. We will release the code here once preparation is complete and the manuscript has been accepted.
+The numerical model-generation scripts and FISH routines are currently being organized and documented. These materials will be made publicly available upon acceptance of the manuscript.
