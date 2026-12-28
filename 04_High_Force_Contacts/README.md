@@ -1,4 +1,4 @@
-# High-Force Contacts at Peak Load
+# High-Force Contacts under Different Force Thresholds
 
 [Summary table (CSV)](Fig34_contact_counts.csv)
 
