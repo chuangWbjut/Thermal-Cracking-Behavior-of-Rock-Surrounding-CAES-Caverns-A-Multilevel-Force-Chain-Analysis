@@ -1,4 +1,4 @@
-treatment_temperature_C,intragranular_before,intergranular_before,total_before,intragranular_after,intergranular_after,total_after,intragranular_increment,intergranular_increment,total_increment
+treatment_temperature_C,intragranular_before,intergranular_before,total_before,intragranular_after,intergranular_after,total_after,intragranular_increment,intergranular_increment,total_cooling_induced_microcracks
 200,0,32,32,0,32,32,0,0,0
 300,26,846,872,31,850,881,5,4,9
 400,550,4874,5424,623,4935,5558,73,61,134
