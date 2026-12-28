@@ -1,0 +1,4 @@
+mineral,thermal_conductivity_W_per_m_K,linear_expansion_per_K,specific_heat_J_per_kg_K,density_kg_per_m3,particle_contact_modulus_GPa,parallel_bond_modulus_GPa,contact_normal_to_shear_stiffness_ratio,bond_normal_to_shear_stiffness_ratio,particle_friction_coefficient,bond_reference_gap_mm,bond_tensile_strength_MPa,bond_cohesion_MPa,bond_friction_angle_deg
+Feldspar,2.4,8.7e-6,1015,2600,7.3,7.3,1.3,1.3,1.2,0.1,80,121,50
+Quartz,7.69,24.3e-6,1015,2650,9.2,9.2,1.0,1.0,1.2,0.1,130,180,50
+Mica,2.3,3.0e-6,1015,2800,5.0,5.0,2.0,2.0,1.2,0.1,70,108,50
