@@ -1,4 +1,4 @@
-# Model Parameters
+# Thermal and Micromechanical Parameters
 
 ## Initial specimen configurations
 
